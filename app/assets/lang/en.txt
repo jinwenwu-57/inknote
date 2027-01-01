@@ -1,0 +1,630 @@
+圆珠笔	Ballpoint
+钢笔	Fountain pen
+毛笔	Brush
+铅笔	Pencil
+虚线	Dashed line
+荧光笔	Highlighter
+录音已删除	Recording deleted
+{0}　点一下播放	{0}  Tap to play
+空白	Blank
+横线	Lined
+窄横线	Narrow lined
+方格	Grid
+点阵	Dots
+康奈尔	Cornell
+待办清单	To-do list
+五线谱	Music staff
+无法创建导出目录 {0}	Can't create the export folder {0}
+{0} / {1}　{2}	{0} / {1}  {2}
+{0}：{1}	{0}: {1}
+{0} 第{1}页	{0} page {1}
+导出	Export
+分组和文件夹的名字一样。\n	Groups have the same names as the folders.\n
+以前导入过、没有变化的 {0} 个文件已跳过。\n	Skipped {0} {0:file|files} imported before and unchanged.\n
+另有 {0} 个文件不是 PDF、图片或墨痕笔记，没有导入。\n	{0} other {0:file is|files are} not a PDF, picture or Mohen note and {0:was|were} not imported.\n
+这个文件夹是空的。\n	This folder is empty.\n
+\n没有成功：\n	\nNot imported:\n
+无法读取这个文件夹：{0}	Can't read this folder: {0}
+（{0}更新）	 (updated {0})
+M月d日	MMM d
+无法保存导入记录	Can't save the import record
+导入	Import
+打不开文件	Can't open the file
+没有读取这个文件的权限	No permission to read this file
+无法识别的文件格式	Unknown file format
+暂不支持 Word / Excel / PPT，请先转成 PDF	Word, Excel and PowerPoint files aren't supported. Convert them to PDF first
+暂不支持 EPUB	EPUB isn't supported yet
+不支持压缩包里的压缩包	An archive inside an archive isn't supported
+压缩包里没有可导入的文件	Nothing in the archive can be imported
+导入了 {0} 个文件，以下没有成功：\n{1}	Imported {0} {0:file|files}. These did not work:\n{1}
+这不是 PDF 文件	This is not a PDF file
+PDF 有密码保护，无法导入	The PDF is password-protected and can't be imported
+PDF 没有页面	The PDF has no pages
+无法识别的图片或文件格式	Unknown picture or file format
+没有这本笔记	No such note
+生成 PDF 失败：{0}	Couldn't create the PDF: {0}
+无法创建临时目录	Can't create a temporary folder
+未命名	Untitled
+图层 1	Layer 1
+无法保存 {0}	Can't save {0}
+备份文件校验没有通过：{0}	The backup file didn't pass the check: {0}
+容器里有不认识的文件：{0}	Unknown file in the container: {0}
+不是有效的 .mohen 文件	Not a valid .mohen file
+文件已损坏：{0}	The file is damaged: {0}
+（副本）	 (copy)
+无法写入笔记目录	Can't write to the notes folder
+容器内容无效：{0}	Invalid container: {0}
+恢复的笔记	Recovered note
+图层 {0}	Layer {0}
+图层	Layers
+、	, 
+关键词：{0}	Keywords: {0}
+要做的事和考试提示	To do and exam hints
+提到的问题	Questions raised
+录音和转文字	Recording and transcription
+墨痕正在录音	Mohen is recording
+锁屏后也会继续录	Keeps recording when the screen is locked
+停止	Stop
+录音中断了：{0}。之前录到的部分已保存。	The recording was interrupted: {0}. What was recorded so far is saved.
+录音还没有放进笔记（{0}），下次打开应用会再试。	The recording is not in the note yet ({0}). Mohen will try again next time it opens.
+麦克风不可用	The microphone isn't available
+麦克风正被别的应用使用	Another app is using the microphone
+麦克风读取失败 {0}	Microphone error {0}
+录音编码没有响应	The audio encoder isn't responding
+录音编码没有收尾	The audio encoder didn't finish
+存储空间快满了，录音已停止并保存。	Storage is almost full. Recording was stopped and saved.
+录音 {0}	Recording {0}
+M月d日 HH.mm	MMM d HH.mm
+M月d日 HH:mm	MMM d HH:mm
+{0}（{1}）	{0} ({1})
+无法整理录音文件	Can't finish the recording file
+这个文件里没有声音	There is no sound in this file
+录音解码没有响应	The audio decoder isn't responding
+无法解码这个录音：{0}	Can't decode this recording: {0}
+正在下载 {0}%	Downloading {0}%
+正在准备下载…	Preparing the download…
+正在下载语音包 {0}%，之后自动转文字	Downloading the speech pack {0}%, then transcribing
+正在载入识别模型，大约 40 秒…	Loading the speech model, about 40 seconds…
+正在转文字 {0}%	Transcribing {0}%
+排队等待转文字…	Waiting to transcribe…
+下面是《{0}》的录音文字稿，由语音识别自动生成，可能有错字和错误的专有名词。请用中文：\n1. 按主题整理成有层次的提纲，保留关键论点、证据、定义和例子，并注上时间；\n2. 列出作业、截止日期和考试提示；\n3. 指出明显的识别错误，以及没有讲清楚、值得课后查证的地方。\n只依据文字稿，不要补充里面没有的内容。\n\n{1}【文字稿】\n{2}	Below is the transcript of a recording from “{0}”. It was made by speech recognition and may contain wrong words and names. Please answer in English:\n1. Organise it by topic into a structured outline with the key arguments, evidence, definitions and examples, and add the times;\n2. List homework, deadlines and exam hints;\n3. Point out obvious recognition errors, and anything unclear that is worth checking afterwards.\nUse only the transcript; don't add anything that isn't in it.\n\n{1}[Transcript]\n{2}
+【自动初步提纲】\n{0}\n\n	[Automatic first outline]\n{0}\n\n
+无法创建目录	Can't create the folder
+存储空间不足	Not enough storage
+下载没有完成，请检查网络后再试{0}	The download didn't finish. Check the network and try again{0}
+（{0}）	 ({0})
+下载的文件校验不对，已丢弃，请再试一次	The downloaded file didn't pass the check and was discarded. Please try again
+无法保存语音包	Can't save the speech pack
+已停止	Stopped
+服务器返回 {0}	The server answered {0}
+墨痕正在转文字	Mohen is transcribing
+在平板上完成，不上传录音	Done on the tablet; the recording is not uploaded
+语音包{0}	Speech pack: {0}
+墨痕正在下载语音包	Mohen is downloading the speech pack
+转文字几次都中断了，可以稍后再试	Transcription was interrupted several times. Try again later
+录音文件不在了	The recording file is gone
+内存不足，关掉几个应用后再试	Not enough memory. Close some apps and try again
+没有 {0} 识别模型	No recognition model for {0}
+等待超时，请检查网络后再试	Timed out. Check the network and try again
+正在下载手写识别包…	Downloading the handwriting pack…
+手写识别暂时不可用：{0}	Handwriting recognition isn't available right now: {0}
+PDF 第 {0} 页打不开	Can't open page {0} of the PDF
+读取 PDF 文字失败	Couldn't read the text of the PDF
+无法创建 {0}	Can't create {0}
+无法写入 {0}	Can't write {0}
+时.mohen	h.mohen
+：	: 
+笔记已不在本机	The note is no longer on this tablet
+未连接云端，仅本机备份	No cloud connected, backed up on this tablet only
+ 上次备份出错	 last backup failed
+：{0} 本已备份	: {0} backed up
+，{0} 本有新改动	, {0} changed since
+，{0} 本未备份	, {0} not backed up
+Dropbox 没有接受这个授权码（HTTP {0}），请重新获取一次	Dropbox didn't accept this code (HTTP {0}). Please get a new one
+Dropbox 登录已失效，请重新登录	The Dropbox sign-in has expired. Please sign in again
+Dropbox 登录服务暂时不可用（HTTP {0}）	The Dropbox sign-in service isn't available right now (HTTP {0})
+Dropbox 返回错误 HTTP {0}：{1}	Dropbox returned HTTP {0}: {1}
+云端的文件已经不在了	The file is no longer in the cloud
+下载失败（HTTP {0}）	Download failed (HTTP {0})
+Google 没有接受这个 Client ID（HTTP {0}），类型要选“电视和受限输入设备”	Google didn't accept this client ID (HTTP {0}). Its type must be “TVs and Limited Input devices”
+Google 没有返回长期登录凭证	Google returned no long-term sign-in
+你在 Google 页面上拒绝了授权	You declined access on the Google page
+Google 登录失败：{0}	Google sign-in failed: {0}
+Google 登录已失效，请重新登录	The Google sign-in has expired. Please sign in again
+Google 登录服务暂时不可用（HTTP {0}）	The Google sign-in service isn't available right now (HTTP {0})
+Google Drive 返回错误 HTTP {0}：{1}	Google Drive returned HTTP {0}: {1}
+Google Drive 上找不到文件	File not found on Google Drive
+名称已被占用	The name is already taken
+云端版本已变化	The cloud version has changed
+Google Drive 没有接受上传	Google Drive didn't accept the upload
+Google Drive 上传失败（HTTP {0}）	Google Drive upload failed (HTTP {0})
+Google Drive 上传没有进展	The Google Drive upload is making no progress
+服务器返回了无法识别的内容（HTTP {0}）	The server sent something unreadable (HTTP {0})
+无法安全保存登录信息	Can't store the sign-in safely
+同步记录损坏：{0}	The sync record is damaged: {0}
+《{0}》{1}	“{0}” {1}
+《{0}》的 PDF：{1}	PDF of “{0}”: {1}
+输入色号	Enter code
+颜色（六位十六进制，如 1238C8）	Colour (six hex digits, e.g. 1238C8)
+颜色格式不对，应为六位，例如 1238C8	That isn't a colour. Use six hex digits, e.g. 1238C8
+最近用过	Recently used
+选择颜色	Choose a colour
+取消	Cancel
+使用	Use
+从页面吸取	Pick from page
+无法打开书写页面。笔记数据没有受影响，可以在书架里导出。\n\n{0}	Can't open the writing page. Your notes are not affected and can be exported from the shelf.\n\n{0}
+《{0}》打不开：{1}	Can't open “{0}”: {1}
+还没有连接云端	No cloud connected yet
+先在设置里登录 Google Drive 或 Dropbox。笔记只有在你选择时才会上传。	Sign in to Google Drive or Dropbox in the settings first. Notes are uploaded only when you choose to.
+去设置	Open settings
+云端备份	Cloud backup
+现在备份这本笔记	Back up this note now
+✓ 文件夹「{0}」每 5 分钟自动备份	✓ Folder “{0}” backs up every 5 minutes
+✓ 每 5 分钟自动备份（点一下关闭）	✓ Auto backup every 5 minutes (tap to turn off)
+打开自动备份：有改动时每 5 分钟一次	Turn on auto backup: every 5 minutes when changed
+这本笔记跟着文件夹「{0}」自动备份。要关闭，请在书架里打开这个文件夹，点「自动备份」	This note is backed up with the folder “{0}”. To stop, open that folder on the shelf and tap “Auto backup”
+已关闭。这本笔记只在你选择时上传	Off. This note is uploaded only when you choose to
+已打开：写字时每 5 分钟、离开笔记时各上传一次	On: uploads every 5 minutes while you write and when you leave the note
+正在后台备份，可以继续写	Backing up in the background. You can keep writing
+《{0}》已备份到云端	“{0}” is backed up to the cloud
+备份没有成功。{0}	The backup didn't work. {0}
+分屏：再打开一本笔记	Split view: open a second note
+关闭分屏，只留《{0}》	Close split view, keep “{0}”
+另一半换一本笔记	Open another note in the other half
+改为上下排列	Put one above the other
+改为左右排列	Put them side by side
+两半交换位置	Swap the halves
+当前这一半大一些	Make this half larger
+两半一样大	Make both halves equal
+当前这一半小一些	Make this half smaller
+分屏	Split view
+另一半打开哪一本？	Which note for the other half?
+返回书架	Back to the shelf
+撤销	Undo
+重做	Redo
+添加一支笔	Add a pen
+橡皮	Eraser
+文本框	Text box
+套索	Lasso
+录音导航	Recordings
+插入	Insert
+上一页	Previous page
+自动保存	Autosave
+每写完一笔就会立即保存，不用手动存。离开笔记后还会在本机自动备份一份。	Every stroke is saved as soon as you finish it. When you leave the note, a copy is also kept on this tablet.
+下一页	Next page
+更多	More
+● 没有声音	● No sound
+● 录音 {0} 分	● Rec {0} min
+当时写字的那一页已经删除了	The page written on at that moment has been deleted
+找不到当时的笔迹，可能已擦除。这是它原来的那一页	Can't find what was written then; it may have been erased. This is the page it was on
+这段录音已经删除了	This recording has been deleted
+正在保存录音，马上会放到这一页上	Saving the recording. It will appear on this page in a moment
+录音	Recording
+停止录音	Stop recording
+开始录音	Start recording
+录音、文字稿和提纲	Recordings, transcript, outline
+{0}　{1}	{0}  {1}
+写这些字的时候没有录音	Nothing was being recorded when this was written
+这些字写于 {0} 段录音，听哪一段？	This was written during {0} recordings. Which one?
+点一下页面上想要的颜色	Tap the colour you want on the page
+擦到哪删到哪	Erase where I rub
+整笔删除	Erase whole strokes
+圈选擦除	Circle to erase
+橡皮大小 {0}	Eraser size {0}
+笔尾橡皮使用同样的方式和大小。	The eraser end of the pen works the same way.
+完成	Done
+清空本页	Clear page
+清空本页？	Clear this page?
+清空后可以撤销。	You can undo this.
+清空	Clear
+这一页打不开	Can't open this page
+{0}\n\n文件没有被改动。	{0}\n\nThe file was not changed.
+已经是最后一页	This is the last page
+复制页面	Copy pages
+已复制到《{0}》	Copied to “{0}”
+没有其他笔记	There are no other notes
+粘贴（{0} 个对象）	Paste ({0} {0:item|items})
+■ 停止录音	■ Stop recording
+● 开始录音	● Start recording
+图片或截图	Picture or screenshot
+在后面加一页	Add a page after this one
+PDF（作为后续页面）	PDF (as following pages)
+分屏设置和关闭	Split view settings
+云端备份：每 5 分钟自动	Cloud backup: every 5 minutes
+云端备份：手动	Cloud backup: manual
+在本笔记中搜索	Search in this note
+目录和页面	Contents and pages
+把本页手写转成文字	Turn this page's handwriting into text
+全屏刷新（清残影）	Refresh the screen (remove ghosting)
+更换本页模板	Change page template
+重命名笔记	Rename note
+导出 PDF	Export PDF
+导出本页图片	Export this page as a picture
+把本页发给 Claude	Send this page to Claude
+把整本发给 Claude（PDF）	Send the whole note to Claude (PDF)
+设置	Settings
+本页模板	Page template
+笔记名称	Note name
+已导出到 {0}	Exported to {0}
+导出图片	Export picture
+读取目录	Reading the contents
+▦ 页面缩略图和管理…	▦ Page thumbnails…
+　	  
+{0}{1}　{2}	{0}{1}  {2}
+目录	Contents
+这一页已不在笔记里	This page is no longer in the note
+准备发送	Preparing
+发送到	Send to
+{0} 选中内容	{0} selection
+显示中	Visible
+已隐藏	Hidden
+改名	Rename
+图层名称	Layer name
+写字、擦除和套索只作用于黑底的当前图层。图层对整本笔记生效。	Writing, erasing and the lasso only affect the current layer (black). Layers apply to the whole note.
+关闭	Close
+新建图层	New layer
+合并最上层	Merge top layer
+合并图层？	Merge layers?
+把最上面的「{0}」并入下面一层，不能撤销。	Merge the top layer “{0}” into the one below. This can't be undone.
+合并	Merge
+合并图层	Merge layers
+插入图片	Insert picture
+导入 PDF	Import PDF
+修改文字	Edit text
+导入字体	Import font
+存不下字体	Can't save the font
+字体文件太大	The font file is too large
+这不是能用的字体文件。请选 .ttf 或 .otf	This font file can't be used. Choose a .ttf or .otf file
+字体已导入	Font imported
+文字 Text 123	Text 文字 123
+小	S
+中	M
+大	L
+特大	XL
+粗体	Bold
+字号 {0}	Size {0}
+黑体	Sans
+宋体	Serif
+等宽	Mono
+＋ 导入字体	＋ Import font
+不透明度 {0}%	Opacity {0}%
+点一下页面开始打字，或拖出一个框。点已有的文字可以修改。	Tap the page to start typing, or drag a box. Tap existing text to edit it.
+字体和字号	Font and size
+复制	Copy
+剪切	Cut
+删除	Delete
+再来一份	Duplicate
+改字	Edit text
+字体字号	Font
+颜色	Colour
+翻译	Translate
+转文字	To text
+变细	Thinner
+变粗	Thicker
+透明度	Opacity
+播放	Play
+听录音	Listen
+发给 Claude	Ask Claude
+裁剪	Crop
+移到图层	To layer
+移到哪个图层？	Move to which layer?
+已复制，可在任何笔记里从“插入”粘贴	Copied. Paste it in any note with “Insert”
+粘贴	Paste
+调色盘…	Palette…
+不透明度	Opacity
+下面的字迹 abc 123	Writing below abc 123
+裁剪（拖动边和角）	Crop (drag edges and corners)
+恢复原图	Whole picture
+保存失败：{0}。请检查存储空间，不要继续书写。没存上的笔迹会自动重试。	Couldn't save: {0}. Check the storage and stop writing. Unsaved strokes will be tried again.
+已保存 {0}	Saved {0}
+未保存！	Not saved!
+＋ 新建文件夹	＋ New folder
+回收站是空的	The trash is empty
+点右上角 + 新建笔记	Tap + at the top right to create a note
+这个文件夹是空的\n\n点右上角 + 在这里新建笔记，或者长按别处的笔记 → 移动到文件夹	This folder is empty\n\nTap + at the top right to create a note here, or press and hold a note elsewhere → Move to folder
+书架	Shelf
+文件夹操作	Folder actions
+备份整个文件夹	Back up folder
+✓ 自动备份：开	✓ Auto backup: on
+自动备份：关	Auto backup: off
+空文件夹	Empty folder
+{0} 本笔记	{0} {0:note|notes}
+ · {0} 个子文件夹	 · {0} {0:subfolder|subfolders}
+ · 自动备份	 · auto backup
+ · 已全部云备份	 · all backed up
+ · 未云备份	 · not backed up
+ · 云端最新 {0}/{1}	 · {0}/{1} up to date in the cloud
+ · 还没有连接云端	 · no cloud connected
+\n云端位置：	\nIn the cloud: 
+，	, 
+打开	Open
+备份整个文件夹到云端	Back up the whole folder
+✓ 自动备份（点一下关闭）	✓ Auto backup (tap to turn off)
+打开自动备份	Turn on auto backup
+重命名	Rename
+移动到…	Move to…
+删除文件夹	Delete folder
+文件夹名称	Folder name
+这个文件夹里还没有笔记	There are no notes in this folder yet
+「{0}」的 {1} 本笔记	{1} {1:note|notes} in “{0}”
+它跟着上一级「{0}」自动备份，请在那里关闭	It is backed up with the folder above, “{0}”. Turn it off there
+已关闭「{0}」的自动备份。云端已有的文件会保留	Auto backup of “{0}” is off. Files already in the cloud stay there
+自动备份「{0}」？	Back up “{0}” automatically?
+里面的 {0} 本笔记会上传，之后有改动时每 5 分钟上传一次。以后放进这个文件夹（包括子文件夹）的笔记也一样。{1}	The {0} {0:note|notes} in it will be uploaded now, then every 5 minutes when changed. So will notes you put in this folder or its subfolders later.{1}
+文件夹不能放进它自己里面	A folder can't be put inside itself
+已经有同名的文件夹「{0}」	There is already a folder called “{0}”
+删除文件夹「{0}」？	Delete the folder “{0}”?
+里面的 {0} 本笔记会移到回收站，可以恢复。云端和本机备份里的副本都会保留。	The {0} {0:note|notes} in it will go to the trash and can be restored. Copies in the cloud and in the local backup are kept.
+新文件夹的名称	Name of the new folder
+在「{0}」里新建文件夹	New folder in “{0}”
+＋ 新建文件夹…	＋ New folder…
+书架（不放进文件夹）	Shelf (no folder)
+移动到	Move to
+ · 本机备份出错	 · local backup failed
+已选 {0}	{0} selected
+全选	All
+恢复	Restore
+彻底删除	Delete forever
+云备份	Cloud backup
+移动	Move
+笔记	Notes
+搜索	Search
+全部录音	All recordings
+多选	Select
+选文件（PDF、图片、录音、笔记、ZIP）	Files (PDF, pictures, audio, notes, ZIP)
+整个文件夹（官方笔记导出的内容）	Whole folder (exported from another notes app)
+导入整个文件夹	Import a whole folder
+先在平板自带的笔记里把笔记导出（PDF 或图片），再在下一步选中存放它们的文件夹，通常叫 Note。\n\n子文件夹也会保留；以前导入过、没有变化的文件会跳过。原来的文件不会改动。\n\n导入的内容是页面背景：可以在上面书写、批注，但原来的笔迹不能逐笔修改。	First export the notes from the tablet's own notes app (as PDF or pictures). Then choose the folder they are in, often called Note.\n\nSubfolders are kept; files imported before and unchanged are skipped. The original files are not touched.\n\nWhat you import becomes the page background: you can write on it, but the old strokes can't be edited one by one.
+选择文件夹	Choose folder
+排序和设置	Sort and settings
+按最近修改	Sort by last change
+按创建时间	Sort by date created
+按名称	Sort by name
+设置与备份…	Settings and backup…
+新建笔记	New note
+先在设置里登录 Google Drive 或 Dropbox，再回来备份。	Sign in to Google Drive or Dropbox in the settings first, then come back.
+正在备份{0}	Backing up {0}
+{0}已备份到云端	{0} backed up to the cloud
+没有全部成功。{0}	Not everything worked. {0}
+先勾选笔记	Select some notes first
+新笔记的模板	Template for the new note
+{0} 笔记	Note {0}
+移动到文件夹	Move to folder
+复制一份	Duplicate
+信息	Info
+复制笔记	Duplicating
+页数：{0}\n创建：{1}\n修改：{2}	Pages: {0}\nCreated: {1}\nChanged: {2}
+\n\n曾用名：	\n\nEarlier names:
+{0}（到 {1}）	{0} (until {1})
+\n\n文件夹：	\n\nFolder: 
+无	none
+\n\n永久编号（改名、移动都不变，云端靠它认出同一本笔记）：\n	\n\nPermanent number (stays the same when you rename or move the note; the cloud uses it to recognise the note):\n
+\n\n云端位置：	\n\nIn the cloud:
+删除 {0} 本笔记？	Delete {0} {0:note|notes}?
+会先移到回收站，可以恢复。云端和本机备份里的副本都会保留。	They go to the trash first and can be restored. Copies in the cloud and in the local backup are kept.
+彻底删除 {0} 本笔记？	Delete {0} {0:note|notes} forever?
+应用内的内容不能再恢复。云端和 {0} 里的副本会保留。	They can't be brought back in the app. Copies in the cloud and in {0} are kept.
+导出 {0} 本	Export {0} {0:note|notes}
+可编辑原件（.mohen）	Editable original (.mohen)
+两种都要	Both
+打包成一个 ZIP（PDF，保留文件夹）	One ZIP (PDFs, folders kept)
+打包成一个 ZIP（原件，保留文件夹）	One ZIP (originals, folders kept)
+导出完成	Export finished
+{0} 本没有导出成功	{0} {0:note was|notes were} not exported
+{0} 本笔记已保存到：\n	{0} {0:note was|notes were} saved to:\n
+{0}\n\n其余已保存到：\n	{0}\n\nThe others were saved to:\n
+好	OK
+导入文件夹	Import folder
+导入了 {0} 本笔记	Imported {0} {0:note|notes}
+没有新的内容	Nothing new
+没有导入成功	Nothing was imported
+＋ 新建一本笔记	＋ New note
+把录音放进哪本笔记？	Which note should the recording go into?
+导入声音	Import audio
+{0}{1} · {2} 页{3}	{0}{1} · {2} {2:page|pages}{3}
+全部笔记	All notes
+回收站	Trash
+最近修改	Last changed
+创建时间	Date created
+名称	Name
+ · 云端是旧版	 · older copy in cloud
+ · 已云备份	 · backed up
+返回	Back
+{0} · 共 {1} 页	{0} · {1} {1:page|pages}
+前移	Earlier
+后移	Later
+复制到…	Copy to…
+复制到哪本笔记？	Copy to which note?
+至少保留一页	At least one page has to stay
+删除 {0} 页？	Delete {0} {0:page|pages}?
+页面上的笔迹会一起删除，不能撤销。	The writing on them is deleted too. This can't be undone.
+先勾选页面	Select some pages first
+粗细 {0}	Width {0}
+从页面吸取颜色	Pick colour from page
+← 移	← Move
+移 →	Move →
+复制一支	Duplicate pen
+至少保留一支笔	At least one pen has to stay
+录音　{0}	Recordings  {0}
+导入声音文件	Import audio file
+文字稿	Transcript
+提纲	Outline
+−15 秒	−15 s
++15 秒	+15 s
+还没有录音	No recordings yet
+{0}　{1}{2}	{0}  {1}{2}
+　▾ 共 {0} 段	  ▾ {0} in all
+● 正在录音，已录 {0} 分钟。{1}	● Recording, {0} min so far.{1}
+　没有收到声音，请检查麦克风。	  No sound is coming in; check the microphone.
+　可以回到笔记继续写字，也可以锁屏。	  You can go back to the note and write, or lock the screen.
+点右上角「开始录音」。录音时写下的字会记住时间，以后选中这些字就能听到当时在讲什么。	Tap “Start recording” at the top right. What you write while recording remembers the time: select it later to hear what was being said.
+这段录音里没有听到说话。	No speech was found in this recording.
+提纲由平板从原话里挑选整理，点一句就从那里播放。需要归纳可用「更多 → 发给 Claude」。	The tablet picks the outline from the original sentences. Tap one to play from there. For a real summary use “More → Ask Claude”.
+点一句就从那里播放，长按可复制或跳到当时的页面。	Tap a sentence to play from there. Press and hold to copy it or go to the page.
+语音包下载失败：{0}	The speech pack couldn't be downloaded: {0}
+转文字需要先下载一次离线语音包（176 MB）。之后不用联网，录音不会上传。	Transcription needs a one-time download of the offline speech pack (176 MB). After that it works without a network and recordings are never uploaded.
+下载并转文字	Download and transcribe
+还没有转成文字。	Not transcribed yet.
+转文字没有完成：{0}	Transcription didn't finish: {0}
+正在录音，停止后才能播放	Recording now. Stop it before playing
+暂停	Pause
+无法播放：{0}	Can't play: {0}
+正在保存录音…	Saving the recording…
+已经在录音了{0}	Already recording{0}
+：《{0}》	: “{0}”
+没有麦克风权限，不能录音	Recording needs the microphone permission
+选择录音	Choose a recording
+复制这一句	Copy this sentence
+到当时的页面（第 {0} 页）	Go to the page (page {0})
+已复制	Copied
+{0}（{1}，{2}）	{0} ({1}, {2})
+把提纲放进笔记（新页面）	Put the outline into the note (new pages)
+提纲　{0}\n\n{1}	Outline  {0}\n\n{1}
+把文字稿放进笔记（新页面）	Put the transcript into the note (new pages)
+文字稿　{0}\n\n{1}	Transcript  {0}\n\n{1}
+发给 Claude 深入归纳	Ask Claude for a deeper summary
+复制提纲	Copy outline
+复制文字稿	Copy transcript
+导出文字稿和提纲（.txt）	Export transcript and outline (.txt)
+{0}\n\n{1}\n\n———— 文字稿 ————\n\n{2}\n	{0}\n\n{1}\n\n———— Transcript ————\n\n{2}\n
+放到页面上（录音卡片）	Put on the page (recording card)
+导出录音	Export recording
+录音名称	Recording name
+重新转文字	Transcribe again
+删除这段录音	Delete this recording
+删除这段录音？	Delete this recording?
+录音和文字稿会从笔记里删除，不能撤销。已经放进笔记的文字会保留。	The recording and its transcript are deleted from the note. This can't be undone. Text already put into the note stays.
+放进笔记	Put into note
+无法读取这个文件	Can't read this file
+播放进度	Playback position
+搜索书名、PDF 正文、文字、手写和录音	Search titles, PDF text, typed text, handwriting and recordings
+在《{0}》里搜索	Search in “{0}”
+清除	Clear
+多个词用空格分开，会找同时包含它们的页面。	Separate words with spaces to find pages that contain all of them.
+没有找到	Nothing found
+{0}{1} 处	{0}{1} {1:result|results}
+前 	First 
+　·　{0}	  ·  {0}
+　·　还有 {0} 页手写正在识别	  ·  {0} handwritten {0:page is|pages are} still being read
+笔记　{0}{1} 页	Note  {0}{1} {1:page|pages}
+　第 {0} 页	  page {0}
+　{0}{1}	  {0}{1}
+文字	Text
+手写	Handwriting
+设置与备份	Settings and backup
+下载语言包	Download language packs
+手写识别（中文、英文）…	Handwriting recognition (Chinese, English)…
+翻译（中文 ⇄ 英文）…	Translation (Chinese ⇄ English)…
+开	On
+关	Off
+还没有备份过	No backup yet
+最近一次 {0}	Last: {0}
+书写	Writing
+笔压手感	Pen pressure
+轻（轻轻写就粗）	Light (thick with a light touch)
+适中	Normal
+重（用力才粗）	Firm (thick only when pressed)
+书写方式	Ink engine
+通用（这台平板没有可用的厂商接口）	Standard (this tablet has no usable low-latency service)
+通用	Standard
+厂商低延迟接口	Maker's low-latency service
+下次打开笔记时生效	Takes effect the next time a note is opened
+用手指写字（两指缩放）	Write with a finger (two fingers zoom)
+自动：没有手写笔时可以	Automatic: yes if there is no pen
+可以	Yes
+不可以	No
+画完停住不抬笔，自动变规整图形	Hold at the end of a stroke to make a neat shape
+手指左右滑动翻页	Swipe with a finger to turn pages
+擦除后深度清残影（擦过的地方会闪一下）	Deep clean after erasing (the erased spot flashes briefly)
+翻页时全屏清残影	Full refresh when turning pages
+从不	Never
+每 {0} 页	Every {0} {0:page|pages}
+跟随系统	Same as the system
+搜索和翻译	Search and translation
+荧光笔划过 PDF 文字时自动翻译	Translate PDF text when the highlighter crosses it
+离线语言包（中英手写识别、中英翻译）	Offline language packs (handwriting and translation, Chinese and English)
+正在检查…	Checking…
+可搜索的页面	Searchable pages
+正在统计…	Counting…
+已下载	Downloaded
+缺翻译包，点按下载	Translation pack missing, tap to download
+缺识别包，点按下载	Handwriting pack missing, tap to download
+点按下载（约 70 MB）	Tap to download (about 70 MB)
+文字 {0} 页，手写 {1} 页	Text {0}, handwriting {1}
+离线语音包（中文、英文，176 MB）	Offline speech pack (Chinese, English, 176 MB)
+出错：{0}，点按重试	Error: {0}. Tap to try again
+点按下载	Tap to download
+正在后台下载，可以继续用平板	Downloading in the background. You can keep using the tablet
+删除语音包？	Delete the speech pack?
+已有的文字稿不受影响，以后转文字要重新下载。	Existing transcripts stay. You would have to download it again to transcribe.
+录完自动转文字	Transcribe when a recording ends
+本机备份	Backup on this tablet
+自动保存一份到 {0}	Keeps a copy in {0}
+出错：{0}	Error: {0}
+云端 e-tablet 文件夹里放 PDF	Put PDFs in the e-tablet cloud folder
+自动备份只用 Wi-Fi	Auto backup on Wi-Fi only
+备份全部笔记到云端	Back up all notes to the cloud
+只上传有改动的	Uploads only what changed
+自动备份的笔记	Notes backed up automatically
+没有。在书架打开一个文件夹，点「自动备份」；单本笔记在笔记里：更多 → 云端备份	None. Open a folder on the shelf and tap “Auto backup”, or for a single note: in the note, More → Cloud backup
+{0} 本，有改动时每 5 分钟一次。开关在文件夹里，或者笔记里：更多 → 云端备份	{0}, every 5 minutes when changed. Switch it in the folder, or in the note: More → Cloud backup
+从云端恢复笔记	Restore notes from the cloud
+笔记不会自己上传。在书架打开一个文件夹，点「备份整个文件夹」或「自动备份」；也可以用「多选」勾选几本，再点「云备份」。\n云端 e-tablet 文件夹里是 PDF，书架上的每个文件夹在那里都是同名的子文件夹。可以继续编辑的原件收在其中的 .inkdesk 文件夹，恢复笔记要用，请不要删。\n备份是单向的：在这里删除笔记，云端文件会保留。每本笔记有一个永久编号：备份过的笔记改名或移动后，云端的同一个文件会自动跟着改，不会多出副本。	Notes are never uploaded on their own. Open a folder on the shelf and tap “Back up folder” or “Auto backup”, or use “Select” to pick some notes and tap “Cloud backup”.\nThe e-tablet folder in the cloud holds PDFs, with a subfolder for every folder on the shelf. The editable originals are in its .inkdesk folder; they are needed to restore notes, so please don't delete it.\nBackup goes one way: deleting a note here leaves the cloud file alone. Every note has a permanent number, so when you rename or move a backed-up note, the same cloud file follows and no second copy appears.
+未连接，点这里登录	Not connected, tap to sign in
+已连接，{0}	Connected. {0}
+重新登录	Sign in again
+断开连接	Disconnect
+断开 {0}？	Disconnect {0}?
+云端已有的文件会保留，之后不再上传。	Files already in the cloud stay there. Nothing more will be uploaded.
+断开	Disconnect
+在浏览器里登录并允许后，把显示的授权码粘贴到这里	Sign in and allow access in the browser, then paste the code it shows here
+连接 Dropbox	Connecting to Dropbox
+连接 Google	Connecting to Google
+在手机或电脑上打开\n{0}	Open this on a phone or computer\n{0}
+输入这个代码并允许访问：\n\n{0}\n\n完成后这里会自动继续。	Enter this code and allow access:\n\n{0}\n\nMohen continues by itself afterwards.
+用平板浏览器打开	Open in the tablet's browser
+代码已过期，请重新登录	The code has expired. Please sign in again
+网络连接失败	No network connection
+登录链接	Sign-in link
+没有可用的浏览器，链接已复制	No browser found. The link was copied
+已连接 {0}。哪些笔记上传由你决定：书架 → 多选 → 云备份	{0} is connected. You decide which notes are uploaded: Shelf → Select → Cloud backup
+还没有连接云端。本机备份会自动进行	No cloud connected yet. The backup on this tablet runs by itself
+正在备份	Backing up
+全部笔记已备份到云端	All notes are backed up to the cloud
+先连接 Dropbox 或 Google Drive	Connect Dropbox or Google Drive first
+从哪里恢复？	Restore from where?
+读取备份列表	Reading the list of backups
+云端的笔记本机都有	Every note in the cloud is already on this tablet
+（本机已删除）	 (deleted here)
+恢复哪些笔记？	Which notes should be restored?
+恢复了 {0} 本，{1} 本没有成功	Restored {0}; {1} did not work
+没有勾选要恢复的笔记	No notes were selected
+已恢复 {0} 本笔记，可以继续编辑	Restored {0} {0:note|notes}, ready to edit
+这段录音里没有写字	Nothing was written during this recording
+书写位置	Show writing
+　{0}	  {0}
+　转文字没有完成：{0}	  Transcription didn't finish: {0}
+取消转文字	Stop transcribing
+文字稿和提纲	Transcript
+{0}　{1} / {2}	{0}  {1} / {2}
+需要先下载一次离线语音包（176 MB）。之后不用联网，录音不会上传。	This needs a one-time download of the offline speech pack (176 MB). After that it works without a network and recordings are never uploaded.
+录音导航　{0}	Recordings  {0}
+正在读取…	Reading…
+还没有录音。打开一本笔记，点「插入 → 开始录音」。	No recordings yet. Open a note and tap “Insert → Start recording”.
+点一段录音，打开它所在的笔记和页面。	Tap a recording to open its note and page.
+点录音找到它的卡片；点下面的笔迹，跳到写字的地方，录音也会停在那一刻。	Tap a recording to find its card. Tap a piece of writing below to go to that spot and that moment of the sound.
+《{0}》{1}　{2}	“{0}”{1}  {2}
+录音时没有写字	Nothing was written while recording
+录音时写了 {0} 处	{0} {0:piece|pieces} of writing while recording
+页面已删除	Page deleted
+第 {0} 页	Page {0}
+（找不到当时的笔迹，可能已擦除）{0}	(Can't find what was written; it may have been erased){0}
+正在识别…	Recognising…
+这里没有可识别的文字	There is no readable text here
+正在翻译…（第一次使用要先下载语言包）	Translating… (the first time, a language pack has to be downloaded)
+翻译失败：{0}	Translation failed: {0}
+复制原文	Copy original
+确定	OK
+请稍候…	Please wait…
+{0}失败	{0}: that didn't work
+知道了	OK

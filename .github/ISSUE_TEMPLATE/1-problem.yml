@@ -1,0 +1,25 @@
+name: 遇到问题 · Problem
+description: 闪退、写字不跟手、备份失败等 · Crash, slow pen, failed backup…
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 请不要上传私人笔记、密钥或登录信息。Please don't upload private notes, keys or sign-in details.
+  - type: input
+    id: device
+    attributes: {label: 平板型号和安卓版本 · Tablet and Android version, placeholder: 例如 Bigme inkNote Color+，安卓 11}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: 墨痕版本 · Mohen version, placeholder: 例如 1.0}
+    validations: {required: true}
+  - type: input
+    id: channel
+    attributes: {label: 书写方式 · Ink engine, description: 「设置 → 书写方式」显示的内容 · As shown in the settings}
+  - type: textarea
+    id: what
+    attributes: {label: 发生了什么 · What happened, description: "出问题前在做什么？ · What were you doing just before?"}
+    validations: {required: true}
+  - type: textarea
+    id: log
+    attributes: {label: 日志（可选）· Logs (optional), description: "Android/data/com.inkdesk.note/files 里的 trail.txt 和 ink.txt，不含笔记内容 · They hold actions and times, not note content"}

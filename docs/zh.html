@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohen 墨痕：安卓电纸书上的手写笔记</title><meta name="description" content="上面看论文，下面记笔记。圈住一行字，就能听到当时的录音。免费开源，没有账号。">
+<link rel="canonical" href="https://jinwenwu-57.github.io/mohen/zh.html"><link rel="alternate" hreflang="en" href="https://jinwenwu-57.github.io/mohen/"><link rel="alternate" hreflang="zh-CN" href="https://jinwenwu-57.github.io/mohen/zh.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://jinwenwu-57.github.io/mohen/zh.html"><meta property="og:title" content="Mohen 墨痕：安卓电纸书上的手写笔记"><meta property="og:description" content="上面看论文，下面记笔记。圈住一行字，就能听到当时的录音。免费开源，没有账号。">
+<meta property="og:image" content="https://jinwenwu-57.github.io/mohen/images/hero.png"><meta property="og:image:width" content="1920"><meta property="og:image:height" content="960"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23161616'/%3E%3Cpath d='M7 20c4-12 7-12 9-4s5 6 9-5' fill='none' stroke='%23ffe14d' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#161616;--paper:#f6f6f3;--line:#d6d6d0;--soft:#55554f;--mark:#ffe14d}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:18px/1.6 "Segoe UI",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper)}
+img{display:block;width:100%;height:auto}a{color:inherit;text-underline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 28px}
+.top{background:var(--ink);color:#fff;overflow:hidden}
+nav{display:flex;gap:26px;align-items:center;padding:22px 0;font-size:16px}nav b{font-size:20px;margin-right:auto}nav a{color:#d4d4ce;text-decoration:none}nav a:hover{color:#fff;text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center;padding:44px 0 0}
+h1{font-size:clamp(40px,6vw,70px);line-height:1.06;letter-spacing:-.025em;font-weight:700}html[lang=zh-CN] h1{letter-spacing:0;line-height:1.18;font-size:clamp(38px,5.4vw,62px)}
+.hero p{font-size:20px;color:#d4d4ce;margin:26px 0 32px;max-width:30em}
+.go{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.b{display:inline-block;background:var(--mark);color:var(--ink);font-weight:700;padding:14px 24px;border-radius:10px;text-decoration:none}.b:hover{background:#fff}.b.s{background:none;color:#fff;box-shadow:inset 0 0 0 2px #6a6a66}.b.s:hover{box-shadow:inset 0 0 0 2px #fff}
+.b:focus-visible,a:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+.hero small{display:block;color:#a9a9a3;font-size:15px;margin:18px 0 48px}
+.show{position:relative;height:560px}.show div{position:absolute;background:#0b0b0b;border:2px solid #6c6c68;border-radius:22px;padding:11px}.show img{border-radius:8px}
+.show .x{width:62%;left:0;top:96px}.show .y{width:66%;right:-14px;top:0;box-shadow:0 20px 50px #000b}
+mark{background:linear-gradient(transparent 12%,var(--mark) 12% 92%,transparent 92%);color:inherit;padding:0 .12em;margin:0 -.12em;white-space:nowrap}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.2;letter-spacing:-.015em}html[lang=zh-CN] h2{letter-spacing:0}
+.f{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center;padding:76px 0;border-bottom:1px solid var(--line)}.f.r{grid-template-columns:1.25fr 1fr}.f.r>div{order:2}
+.f p{margin-top:16px;color:var(--soft);font-size:19px}.f img,.g img{border:1px solid var(--line);border-radius:14px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:52px 40px;padding:76px 0}.g h3{font-size:22px;margin:18px 0 4px}.g p{color:var(--soft)}
+.own{background:var(--mark);padding:68px 0}.own .w{display:grid;grid-template-columns:1fr 1.25fr;gap:56px}.own ul{padding:0;list-style:none}.own li{padding:12px 0;border-top:2px solid #16161633}.own li:first-child{border:0;padding-top:4px}
+.i{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;padding:76px 0}.i ol{padding-left:1.3em}.i li{padding:0 0 12px 6px}.i .n{color:var(--soft);font-size:16px;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:17px}td,th{text-align:left;padding:13px 16px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:15px;color:var(--soft);font-weight:600}
+.t{padding:0 0 76px}.t h2{margin-bottom:22px}.t p{margin-top:20px;color:var(--soft);max-width:46em}
+footer{background:var(--ink);color:#c9c9c3;padding:40px 0;font-size:16px}footer .w{display:flex;flex-wrap:wrap;gap:12px 28px}footer span{flex-basis:100%;color:#a9a9a3;font-size:15px}
+@media(max-width:820px){.hero,.f,.f.r,.g,.own .w,.i{grid-template-columns:1fr;gap:26px}.f.r>div{order:0}.f,.g,.i{padding:52px 0}.show{height:min(98vw,560px)}.show .x{top:12vw}nav{gap:18px}nav .h{display:none}.hero{padding-top:20px}.hero small{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="top"><div class="w"><nav><b>Mohen 墨痕</b><a class="h" href="#features">功能</a><a class="h" href="#install">安装</a><a class="h" href="#tablets">哪些平板能用</a><a href="https://github.com/jinwenwu-57/mohen">GitHub</a><a href="./" lang="en">English</a></nav>
+<div class="hero"><div><h1>上面看论文<br>下面记笔记</h1><p>Mohen 墨痕是安卓电纸书上的手写笔记应用。论文和笔记同屏打开，边写边录音，手写的字也能搜到。</p><div class="go"><a class="b" href="https://github.com/jinwenwu-57/mohen/releases/download/v1.0/Mohen-1.0.apk">下载 1.0（APK）</a><a class="b s" href="https://github.com/jinwenwu-57/mohen/tree/main/app">查看源代码</a></div><small>免费 · 安卓 11 以上、64 位 ARM、带手写笔 · 不用 Root</small></div>
+<div class="show"><div class="x"><img src="images/screen-note.png" alt="一页手写的课堂笔记" width="930" height="1240"></div><div class="y"><img src="images/screen-split.png" alt="上半屏是论文，下半屏是笔记" width="930" height="1240"></div></div></div></div></header>
+<main><div class="w" id="features">
+<section class="f"><div><h2>两份资料，<mark>一支笔</mark></h2><p>PDF 和笔记放在同一屏，两边都能写。下次打开其中一份，另一份会一起回来。</p></div><img src="images/split.png" alt="上面是论文，下面是手写笔记" loading="lazy" width="1440" height="960"></section>
+<section class="f r"><div><h2>圈住字，<mark>听当时的录音</mark></h2><p>边写边录。以后选中几个字，就从写它们之前几秒开始播放；也能从录音跳回写字的地方。</p></div><img src="images/sound.png" alt="笔记和录音播放条" loading="lazy" width="1440" height="960"></section>
+<section class="f"><div><h2>手写的字，<mark>也能搜</mark></h2><p>标题、PDF 正文、文本框和录音文字稿一起搜，点结果直接打开那一页。</p></div><img src="images/search.png" alt="搜索结果" loading="lazy" width="1440" height="960"></section>
+<section class="g"><div><img src="images/translate.png" alt="荧光笔划过的英文旁边有译文" loading="lazy" width="1440" height="960"><h3>划过英文，出现译文</h3><p>用荧光笔划 PDF 里的句子，中文就显示在旁边。</p></div><div><img src="images/write.png" alt="手写笔记和示意图" loading="lazy" width="1440" height="960"><h3>画图自动变规整</h3><p>画完停一下就行。六种笔，粗细、颜色、透明度都能调。</p></div><div><img src="images/text.png" alt="手写旁边的文本框" loading="lazy" width="1440" height="960"><h3>要打字也可以</h3><p>文本框能换字体，也能导入自己的字体。图片能调透明度。</p></div><div><img src="images/shelf.png" alt="书架和文件夹" loading="lazy" width="1440" height="960"><h3>文件夹整理，按需备份</h3><p>一层层放。整个文件夹可以一起备份。</p></div></section></div>
+<section class="own"><div class="w"><h2>笔记是你自己的</h2><ul><li>没有账号，没有广告，也没有我们的服务器。</li><li>每写完一笔，马上存在平板上。</li><li>云备份默认关闭。传哪些到你自己的 Google Drive 或 Dropbox，由你决定。</li><li>可以导出成 PDF，或能继续编辑的原件。</li><li>墨痕使用 Google ML Kit。它会向 Google 发送设备信息等使用数据，不含笔记内容。</li></ul></div></section>
+<div class="w"><section class="i" id="install"><h2>安装</h2><div><ol><li>在平板上下载 <a href="https://github.com/jinwenwu-57/mohen/releases/download/v1.0/Mohen-1.0.apk">墨痕-1.0.apk</a>。</li><li>在文件管理里点开，允许安装这个来源的应用。</li><li>点右上角的 ＋，选一种模板，开始写。</li></ol><p class="n">以后更新直接覆盖安装。卸载会删掉笔记。也可以 <a href="https://github.com/jinwenwu-57/mohen#让-ai-帮你装">让 AI 帮你装</a>。</p></div></section>
+<section class="t" id="tablets"><h2>哪些平板能用</h2><table><tr><th>平板</th><th>书写方式</th><th>测试情况</th></tr><tr><td>Bigme inkNote Color+，安卓 11</td><td>厂商手写接口</td><td>实机检测</td></tr><tr><td>安卓 11、14、16</td><td>通用方式</td><td>只在虚拟平板上测过</td></tr><tr><td>其他 Bigme、Boox、科大讯飞等</td><td>预计用通用方式</td><td>还没有实机测试</td></tr></table><p><b>这是测试版。</b>重要笔记请另外留一份。较新的功能和整个 1.0 版只在虚拟平板上测过，书写延迟还没有测量。你有别的平板的话，欢迎 <a href="https://github.com/jinwenwu-57/mohen/issues/new/choose">告诉我们写起来怎么样</a>。</p></section></div></main>
+<footer><div class="w"><a href="https://github.com/jinwenwu-57/mohen">GitHub</a><a href="https://github.com/jinwenwu-57/mohen/blob/main/Mohen-manual.pdf">使用说明书</a><a href="https://github.com/jinwenwu-57/mohen/issues/new/choose">反馈</a><a href="https://github.com/jinwenwu-57/mohen/blob/main/LICENSE">Apache 2.0</a><span>图片是虚拟平板上的示例笔记。</span></div></footer></body></html>

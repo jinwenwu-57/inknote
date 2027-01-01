@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">墨痕</string>
+  <string name="read_notes">读取墨痕笔记</string>
+  <string name="import_to">导入到墨痕</string>
+  <string name="search_in">在墨痕中搜索</string>
+  <string name="settings">设置</string>
+  <string name="recordings">录音</string>
+</resources>

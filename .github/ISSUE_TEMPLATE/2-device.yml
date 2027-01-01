@@ -1,0 +1,21 @@
+name: 机型反馈 · Device report
+description: 告诉我们你的平板能不能用 · Does it work on your tablet?
+labels: [device]
+body:
+  - type: input
+    id: device
+    attributes: {label: 平板型号和安卓版本 · Tablet and Android version}
+    validations: {required: true}
+  - type: input
+    id: pen
+    attributes: {label: 手写笔 · Pen, placeholder: 例如 Wacom 电磁笔、原装主动笔}
+  - type: input
+    id: channel
+    attributes: {label: 书写方式 · Ink engine, description: 「设置 → 书写方式」显示的内容 · As shown in the settings}
+  - type: dropdown
+    id: feel
+    attributes: {label: 写字跟手吗 · How does writing feel, options: [和自带笔记差不多 · Like the built-in notes app, 稍慢但能用 · A little slower but usable, 太慢不能用 · Too slow, 装不上或打不开 · Does not install or open]}
+    validations: {required: true}
+  - type: textarea
+    id: more
+    attributes: {label: 其他情况 · Anything else, description: "压感、笔尾橡皮、残影 · Pressure, pen-end eraser, ghosting"}

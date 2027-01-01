@@ -1,0 +1,8 @@
+app/libs/
+app/out/
+app/.cache/
+__pycache__/
+*.keystore
+*.jks
+*password*
+*.apk

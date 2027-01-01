@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="white">#FFFFFF</color>
+  <string name="app_name">Mohen</string>
+  <string name="read_notes">Read Mohen notes</string>
+  <string name="import_to">Import into Mohen</string>
+  <string name="search_in">Search in Mohen</string>
+  <string name="settings">Settings</string>
+  <string name="recordings">Recordings</string>
+  <style name="NoAnim">
+    <item name="android:windowEnterAnimation">@null</item>
+    <item name="android:windowExitAnimation">@null</item>
+    <item name="android:activityOpenEnterAnimation">@null</item>
+    <item name="android:activityOpenExitAnimation">@null</item>
+    <item name="android:activityCloseEnterAnimation">@null</item>
+    <item name="android:activityCloseExitAnimation">@null</item>
+  </style>
+  <style name="DialogButton" parent="android:Widget.Material.Light.Button.Borderless.Colored">
+    <item name="android:textAllCaps">false</item>
+  </style>
+  <style name="Dialog" parent="android:Theme.Material.Light.Dialog.Alert">
+    <item name="android:buttonBarButtonStyle">@style/DialogButton</item>
+    <item name="android:windowAnimationStyle">@style/NoAnim</item>
+    <item name="android:backgroundDimEnabled">false</item>
+    <item name="android:windowBackground">@drawable/dialog_bg</item>
+    <item name="android:colorAccent">#000000</item>
+    <item name="android:textColorPrimary">#000000</item>
+    <item name="android:textColorSecondary">#333333</item>
+  </style>
+  <style name="App" parent="android:Theme.Material.Light.NoActionBar">
+    <item name="android:windowAnimationStyle">@style/NoAnim</item>
+    <item name="android:windowBackground">@color/white</item>
+    <item name="android:colorAccent">#000000</item>
+    <item name="android:colorPrimary">#000000</item>
+    <item name="android:colorControlHighlight">#00000000</item>
+    <item name="android:textColorPrimary">#000000</item>
+    <item name="android:textColorSecondary">#333333</item>
+    <item name="android:statusBarColor">#FFFFFF</item>
+    <item name="android:navigationBarColor">#FFFFFF</item>
+    <item name="android:windowLightStatusBar">true</item>
+    <item name="android:alertDialogTheme">@style/Dialog</item>
+    <item name="android:stateListAnimator">@null</item>
+  </style>
+</resources>
