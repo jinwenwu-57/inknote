@@ -15,7 +15,9 @@
 
 <p align="center"><a href="#install">Install</a> · <a href="#let-an-ai-install-it">Let an AI install it</a> · <a href="#before-you-start">Before you start</a> · <a href="#which-tablets-work">Which tablets work</a> · <a href="#build-it-yourself">Source</a> · <a href="https://github.com/jinwenwu-57/mohen/issues/new/choose">Feedback</a></p>
 
-The notes app that comes with an Android e-ink tablet usually writes well and does little else. Mohen aims for both: **read a paper on top and take notes below, or circle a line to hear what was being said when you wrote it.** Free and open source, no account, no ads. Your notes stay on your tablet.
+The built-in notes app on an Android e-ink tablet usually writes more smoothly than third-party apps, but it often lacks features. Mohen aims for both: **smooth writing and powerful features.**
+
+Free and open source, no account, no ads. Your notes stay on your tablet.
 
 <p align="center"><img src="docs/images/en/demo.gif" alt="Demo: handwriting, linked recordings, split screen, outlines, PDF notes, search, text boxes, backup"></p>
 
@@ -79,7 +81,7 @@ SHA-256: `e8421ae247d32418859157c57cfed90aac5f518bba659f6642b119d0b061ad54`
 ## Before you start
 
 > [!WARNING]
-> **This is a beta. Keep another copy of important notes.**
+> **This is a beta. Back up important notes to the cloud, and keep another copy.**
 
 - Cloud backup is off by default. To use it you first create a free client ID of your own; see [Cloud backup](docs/cloud-backup.md).
 - The interface is in English unless your tablet is set to Chinese. Change it under **Sort and settings → Settings and backup… → 语言 / Language**. The PDF manual is in Chinese only.
@@ -114,7 +116,9 @@ Your own build is signed with a test key from your computer, so it can't be inst
 
 ## Help make it better
 
-**Reports from real tablets help most.** Write a page and fill in the [device report](https://github.com/jinwenwu-57/mohen/issues/new/choose); English is fine. If Mohen is useful to you, a ⭐ helps other e-ink users find it.
+I want Mohen to write smoothly on every model, and that takes reports from real tablets. The [device report](https://github.com/jinwenwu-57/mohen/issues/new/choose) takes two minutes and tells me what to improve next, so this free, open-source app can help more people. English is fine.
+
+If you find it useful, a ⭐ helps other e-ink users find it too.
 
 ## Privacy
 
